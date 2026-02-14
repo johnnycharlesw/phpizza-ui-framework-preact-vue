@@ -1,0 +1,29 @@
+{
+  "name": "phpizza-ui-framework-preact",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "preact": "^10.28.3"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/plugin-transform-react-jsx": "^7.28.6",
+    "@babel/preset-env": "^7.29.0",
+    "@vue/compiler-sfc": "^3.5.28",
+    "@vue/runtime-dom": "^3.5.28",
+    "gulp": "^5.0.1",
+    "gulp-babel": "^8.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-typescript": "^6.0.0-alpha.1",
+    "through2": "^4.0.2",
+    "typescript": "^5.9.3"
+  }
+}
